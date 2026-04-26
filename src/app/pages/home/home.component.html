@@ -1,0 +1,20 @@
+<section class="home-card">
+  <img [src]="profileImage" alt="Profile picture" class="profile-image">
+
+  <h1>{{ name }}</h1>
+  <h2>{{ title }}</h2>
+  <p><strong>Student ID:</strong> {{ studentId }}</p>
+  <p>{{ bio }}</p>
+</section>
+
+<section class="projects-section">
+  <h2>Simple Projects</h2>
+
+  <div class="projects-grid">
+    <app-project-card
+      *ngFor="let project of projects"
+      [projectTitle]="project.title"
+      [projectDescription]="project.description">
+    </app-project-card>
+  </div>
+</section>

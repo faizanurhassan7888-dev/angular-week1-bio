@@ -1,0 +1,12 @@
+<app-navbar
+  [selectedPage]="currentPage"
+  (navEvent)="navigateTo($event)">
+</app-navbar>
+
+<main class="page-wrapper">
+  <app-home *ngIf="currentPage === 'home'"></app-home>
+  <app-skills *ngIf="currentPage === 'skills'"></app-skills>
+  <app-contact *ngIf="currentPage === 'contact'"></app-contact>
+</main>
+
+<app-footer></app-footer>

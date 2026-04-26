@@ -1,0 +1,23 @@
+<nav class="navbar">
+  <div class="brand">Faizanur Hassan</div>
+
+  <div class="nav-links">
+    <button
+      [class.active]="selectedPage === 'home'"
+      (click)="changePage('home')">
+      Home
+    </button>
+
+    <button
+      [class.active]="selectedPage === 'skills'"
+      (click)="changePage('skills')">
+      Skills
+    </button>
+
+    <button
+      [class.active]="selectedPage === 'contact'"
+      (click)="changePage('contact')">
+      Contact
+    </button>
+  </div>
+</nav>

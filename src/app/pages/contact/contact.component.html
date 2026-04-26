@@ -1,0 +1,36 @@
+<section class="contact-card">
+  <h1>Contact Me</h1>
+  <p>Please fill out the form below.</p>
+
+  <form (ngSubmit)="submitForm()">
+    <label for="name">Name</label>
+    <input
+      id="name"
+      type="text"
+      name="name"
+      [(ngModel)]="name">
+
+    <label for="email">Email</label>
+    <input
+      id="email"
+      type="email"
+      name="email"
+      [(ngModel)]="email">
+
+    <label for="message">Message</label>
+    <textarea
+      id="message"
+      name="message"
+      rows="5"
+      [(ngModel)]="message"></textarea>
+
+    <button type="submit" [disabled]="isFormInvalid">Send Message</button>
+  </form>
+
+  <div class="success-box" *ngIf="submitted">
+    <p><strong>Thank you!</strong> Your message has been entered.</p>
+    <p>Name: {{ name }}</p>
+    <p>Email: {{ email }}</p>
+    <p>Message: {{ message }}</p>
+  </div>
+</section>
